@@ -1,9 +1,4 @@
 """
-outils_dl.py : fonctions de la partie Deep Learning (U-Net binaire tomate / fond).
-
-Ce fichier ne contient QUE des fonctions et des classes (rien ne s'exécute à l'import).
-Le notebook DEEP_LEARNING.ipynb les importe puis les appelle, comme pour la partie classique.
-
 Convention de formes :
     image  : (3, 256, 448)  float entre 0 et 1   (canaux d'abord, format PyTorch)
     masque : (1, 256, 448)  float, 0 = fond, 1 = tomate
