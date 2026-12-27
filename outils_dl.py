@@ -1,4 +1,6 @@
 """
+outils_dl.py : Dataset, modèle U-Net, perte, métrique, entraînement et évaluation.
+
 Convention de formes :
     image  : (3, 256, 448)  float entre 0 et 1   (canaux d'abord, format PyTorch)
     masque : (1, 256, 448)  float, 0 = fond, 1 = tomate
@@ -67,9 +69,9 @@ class PetitUNet(nn.Module):
 
     Idée du U :
       - la descente (encodeur) divise la taille de l'image par 2 à chaque niveau :
-        le réseau comprend CE QU'IL Y A dans l'image ;
+        le réseau comprend ce qu'il y a dans l'image ;
       - la montée (décodeur) remultiplie la taille par 2 à chaque niveau :
-        le réseau redessine OÙ c'est, pixel par pixel ;
+        le réseau redessine où c'est, pixel par pixel ;
       - les "skip connections" (torch.cat) recopient les détails de la descente
         vers la montée, ce qui garde les contours des petites tomates.
     """
