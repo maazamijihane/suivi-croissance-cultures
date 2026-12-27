@@ -1,7 +1,7 @@
 """
 donnees_dl.py : chargement des données du dataset (images, masques overall, splits).
 
-Les chemins des CSV viennent d'un autre ordinateur : on les reconstruit avec le nom de fichier.
+Les chemins des images et des masques sont reconstruits à partir du nom de fichier.
 Les images sont réduites à 448 x 256 et gardées en uint8 (0..255). Les masques valent 0 ou 1.
 Un fichier cache évite de relire les 677 grandes images (environ 3 min 30 la première fois).
 """
@@ -16,7 +16,7 @@ TAILLE = (448, 256)   # (largeur, hauteur)
 
 
 def dossier_dataset():
-    """Dossier 'dataset' situé à côté du dossier du notebook (marche sur les deux PC)."""
+    """Dossier 'dataset' situé à côté du dossier du notebook (chemin relatif)."""
     return Path.cwd().parent / "dataset"
 
 
