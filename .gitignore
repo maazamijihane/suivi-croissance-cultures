@@ -1,3 +1,21 @@
+# Fichiers temporaires Python
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
+.env
+
+# Configuration locale
+.vscode/
+
+# Jeux de données
+dataset/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
